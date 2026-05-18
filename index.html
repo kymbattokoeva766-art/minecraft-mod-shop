@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MC Premium | Neon Mod Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="glass-nav">
+            <div class="logo">MC<span>PREMIUM</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#catalog">Каталог</a></li>
+                    <li><a href="#">Сборки</a></li>
+                    <li><a href="#">Поддержка</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn-login">Войти</button>
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Прокачай свой <br><span>Minecraft</span> на максимум</h1>
+            <p>Эксклюзивные моды, ресурспаки и шейдеры с неоновым качеством</p>
+            <a href="#catalog" class="btn-neon">В КАТАЛОГ <i class="fas fa-arrow-down"></i></a>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <section id="catalog" class="catalog">
+        <h2 class="section-title">Премиум Каталог</h2>
+        <div class="grid" id="product-grid">
+            <!-- JS generates items here -->
+        </div>
+    </section>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content glass">
+            <h3>Ваша корзина</h3>
+            <div id="cart-items"></div>
+            <div class="cart-total">Итого: <span id="total-price">0</span> ₽</div>
+            <button class="btn-checkout" onclick="checkout()">Оформить заказ</button>
+            <button class="btn-close" onclick="toggleCart()">Закрыть</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">MC<span>PREMIUM</span></div>
+            <div class="socials">
+                <a href="#"><i class="fab fa-discord"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p>© 2026 Minecraft Premium Mods. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
